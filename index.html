@@ -1,0 +1,440 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Feed the Alien — palestras, workshops e consultoria em IA e inovação</title>
+<meta name="description" content="Palestras, workshops e consultoria em inovação e Inteligência Artificial. Uma empresa brasileira que parte da discordância para criar algo novo.">
+
+<!-- ATENÇÃO: o domínio abaixo se repete em vários lugares deste head, no
+     JSON-LD, no robots.txt e no sitemap.xml. Se não for feedthealien.com,
+     troque em todos. -->
+<link rel="canonical" href="https://feedthealien.com/">
+
+<!-- Como o link aparece ao ser compartilhado no WhatsApp, LinkedIn e afins -->
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:site_name" content="Feed the Alien">
+<meta property="og:url" content="https://feedthealien.com/">
+<meta property="og:title" content="Feed the Alien — palestras, workshops e consultoria em IA e inovação">
+<meta property="og:description" content="Palestras, workshops e consultoria em inovação e Inteligência Artificial. Uma empresa brasileira que parte da discordância para criar algo novo.">
+<meta property="og:image" content="https://feedthealien.com/seo-fta.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="Feed the Alien — palestras, workshops e consultoria em IA e inovação">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="fta.png">
+<meta name="theme-color" content="#f6f7ed">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100;200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- O ?v= força o navegador a buscar a versão nova em vez de usar a do cache.
+     Ao alterar CSS/JS, incremente o número. -->
+<link rel="stylesheet" href="styles.css?v=124">
+<script>
+  /* Liga o efeito de entrada antes da primeira pintura, para o texto não
+     piscar visível e sumir. Sem JS, ou com movimento reduzido, o conteúdo
+     simplesmente aparece normalmente. */
+  if (!window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+    document.documentElement.classList.add('js-reveal');
+  }
+</script>
+<script src="barra-rolagem.js?v=124" defer></script>
+<script src="reveal.js?v=124" defer></script>
+<script src="carousel.js?v=124" defer></script>
+<script src="copy-email.js?v=124" defer></script>
+<script src="lightbox.js?v=124" defer></script>
+<script src="menu.js?v=124" defer></script>
+<script src="flip.js?v=124" defer></script>
+
+<!-- Dados estruturados: é assim que buscadores e assistentes de IA leem quem
+     é a empresa, o que ela faz e onde encontrá-la, sem depender de adivinhar
+     pelo texto. Tudo aqui precisa bater com o que está visível na página —
+     schema que promete o que a página não mostra é penalizado. -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://feedthealien.com/#organizacao",
+      "name": "Feed the Alien",
+      "alternateName": "FTA",
+      "url": "https://feedthealien.com/",
+      "logo": "https://feedthealien.com/fta.png",
+      "image": "https://feedthealien.com/fta.png",
+      "email": "contact@feedthealien.com",
+      "slogan": "fazemos diferente. pensamos diferente.",
+      "description": "Consultoria brasileira de inova\u00e7\u00e3o e Intelig\u00eancia Artificial. Da pesquisa sobre inova\u00e7\u00e3o em conte\u00fado \u00e0 IA, parte da discord\u00e2ncia para criar algo novo.",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "S\u00e3o Paulo",
+        "addressCountry": "BR"
+      },
+      "sameAs": [
+        "https://www.instagram.com/alien.thework/",
+        "https://www.linkedin.com/company/feed-the-alien/",
+        "https://benchy.substack.com/"
+      ],
+      "knowsAbout": [
+        "Intelig\u00eancia Artificial",
+        "Inova\u00e7\u00e3o",
+        "Design thinking",
+        "Criatividade",
+        "Tecnologia"
+      ],
+      "makesOffer": [
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Palestras",
+            "description": "Palestras sobre tecnologia, inova\u00e7\u00e3o, Intelig\u00eancia Artificial e criatividade.",
+            "serviceType": "Palestra corporativa"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Workshops",
+            "description": "Workshops de Design thinking e de uso de Intelig\u00eancia Artificial para idea\u00e7\u00e3o.",
+            "serviceType": "Workshop corporativo"
+          }
+        },
+        {
+          "@type": "Offer",
+          "itemOffered": {
+            "@type": "Service",
+            "name": "Consultoria",
+            "description": "Consultoria em inova\u00e7\u00e3o, conte\u00fado e Intelig\u00eancia Artificial.",
+            "serviceType": "Consultoria"
+          }
+        }
+      ]
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://feedthealien.com/#site",
+      "url": "https://feedthealien.com/",
+      "name": "Feed the Alien",
+      "inLanguage": "pt-BR",
+      "publisher": { "@id": "https://feedthealien.com/#organizacao" }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+
+<div class="page">
+
+<header class="topo">
+  <a class="topo-logo reveal" href="#sobre">
+    <picture>
+      <source type="image/avif" srcset="ftaheader.avif">
+      <img src="ftaheader.png" alt="Feed the Alien">
+    </picture>
+  </a>
+  <button type="button" class="topo-botao" aria-expanded="false" aria-controls="menu"
+          aria-label="Abrir menu">
+    <span class="topo-risco"></span>
+    <span class="topo-risco"></span>
+    <span class="topo-risco"></span>
+  </button>
+
+  <nav class="topo-links reveal" id="menu" aria-label="Menu">
+    <a href="#contato">fale conosco</a>
+    <a href="https://www.instagram.com/alien.thework/" target="_blank" rel="noopener noreferrer">instagram</a>
+    <a href="https://www.linkedin.com/company/feed-the-alien/" target="_blank" rel="noopener noreferrer">linkedin</a>
+    <a href="https://benchy.substack.com/" target="_blank" rel="noopener noreferrer">benchy</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="hero-top">
+    <picture>
+      <source type="image/avif" srcset="fta.avif">
+      <img class="logo-mark reveal" src="fta.png" alt="FTA">
+    </picture>
+  </div>
+  <!-- Um h1 só para a página: as duas frases são um par, e o próprio h1 é a
+       grade que as posiciona em bandas diferentes. -->
+  <h1 class="hero-headline grid2">
+    <span class="line-1 reveal"><span>fazemos</span> <span>diferente.</span></span>
+    <span class="line-2 reveal"><span>pensamos</span> <span>diferente.</span></span>
+  </h1>
+</section>
+
+<main>
+  <section class="sobre" id="sobre">
+    <picture class="sobre-frutas">
+      <source media="(max-width: 899px)" type="image/avif" srcset="frutas-mobile.avif">
+      <source media="(max-width: 899px)" srcset="frutas-mobile.png">
+      <source type="image/avif" srcset="frutas.avif">
+      <img src="frutas.png" alt="" aria-hidden="true">
+    </picture>
+    <h2 class="sobre-title reveal">sobre</h2>
+    <div class="grid2">
+      <div class="sobre-col">
+        <div class="sobre-text reveal">
+          <p>A <strong>Feed the Alien</strong> tem como proposta <strong>divergir para criar</strong>. Fundada com uma metodologia de pensar no diferente para questionar e trazer novas soluções.</p>
+          <p>Da pesquisa sobre inovação em conteúdo à Inteligência Artificial, partimos da discordância para criar algo novo, fresco, cítrico.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="fazemos" id="o-que-fazemos">
+    <div class="grid2 fazemos-row fazemos-row--destaque">
+      <div class="fazemos-marca">
+        <div class="reveal">
+          <h2 class="fazemos-olho">O que fazemos</h2>
+          <p class="fazemos-palavras">
+            <span>Palestras</span>
+            <span>Workshops</span>
+            <span>Consultoria</span>
+          </p>
+        </div>
+      </div>
+
+      <div class="col-left reveal">
+        <p>Pesquisamos tecnologia, inovação, inteligência artificial e criatividade como temas para palestras e trabalhamos com Design thinking em workshops.</p>
+      </div>
+      <div class="carousel carousel--sempre carousel--ampliavel">
+        <div class="cards-3">
+          <div class="card">
+            <div class="card-visual">
+              <picture>
+                <source type="image/avif" srcset="artur01.avif">
+                <img src="artur01.jpg" loading="lazy" decoding="async" alt="Artur palestrando na Rio Innovation Week sobre o passado como guia para um futuro sustentável com Inteligência Artificial">
+              </picture>
+              <div class="card-info">
+                <h4>Rio Innovation Week</h4>
+                <p>Palestra sobre como inovações passadas podem nos dizer mais sobre o futuro da IA do que qualquer futurista.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-visual">
+              <picture>
+                <source type="image/avif" srcset="artur02.avif">
+                <img src="artur02.jpg" loading="lazy" decoding="async" alt="Artur apresentando um slide que compara IA tática e estratégica durante um workshop">
+              </picture>
+              <div class="card-info">
+                <h4>Unilever</h4>
+                <p>Palestra para a diretoria LATAM da Unilever sobre como trabalhar com IA de forma estratégica.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-visual">
+              <picture>
+                <source type="image/avif" srcset="artur03.avif">
+                <img src="artur03.jpg" loading="lazy" decoding="async" alt="Artur conduzindo um workshop sobre como operar Inteligência Artificial para um grupo sentado em roda">
+              </picture>
+              <div class="card-info">
+                <h4>Unilever</h4>
+                <p>Palestra para a diretoria LATAM da Unilever sobre como trabalhar com IA de forma estratégica.</p>
+              </div>
+            </div>
+          </div>
+          <div class="card">
+            <div class="card-visual">
+              <picture>
+                <source type="image/avif" srcset="artur04.avif">
+                <img src="artur04.jpg" loading="lazy" decoding="async" alt="Artur ao microfone durante uma palestra em auditório">
+              </picture>
+              <div class="card-info">
+                <h4>Danone</h4>
+                <p>Workshop prático de utilização de IA para ideação.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </section>
+
+  <section class="incubacao">
+    <div class="incubacao-inner grid2">
+      <!-- Cada card vira ao ser clicado e mostra o verso com a marca do projeto.
+           Para ligar um projeto que ainda está "em breve", troque o
+           <span class="verso-breve">em breve</span> por:
+           <a class="verso-link" href="ENDERECO"
+              target="_blank" rel="noopener noreferrer">saiba mais</a>
+           e ajuste o src do .verso-marca (instagram.png ou substack.png).   -->
+      <div class="incubacao-grade reveal">
+        <div class="card" data-projeto="Tá calor">
+          <div class="card-giro">
+            <button type="button" class="card-visual card-frente"
+                    aria-label="Ver mais sobre Tá calor">
+              <picture>
+                <source type="image/avif" srcset="tacalor.avif">
+                <img src="tacalor.jpg" loading="lazy" decoding="async" alt="Tá calor — podcast de entretenimento">
+              </picture>
+            </button>
+            <div class="card-verso">
+              <button type="button" class="verso-fechar" aria-label="Fechar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+              </button>
+              <picture>
+                <source type="image/avif" srcset="instagram.avif">
+                <img class="verso-marca" src="instagram.png" loading="lazy" decoding="async" alt="Instagram">
+              </picture>
+              <a class="verso-link" href="https://www.instagram.com/tacalor.podcast/"
+                 target="_blank" rel="noopener noreferrer">saiba mais</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-projeto="Unknown Gold">
+          <div class="card-giro">
+            <button type="button" class="card-visual card-frente"
+                    aria-label="Ver mais sobre Unknown Gold">
+              <picture>
+                <source type="image/avif" srcset="unkowngold.avif">
+                <img src="unkowngold.jpg" loading="lazy" decoding="async" alt="Unknown Gold — projeto de arte para documentar paixões">
+              </picture>
+            </button>
+            <div class="card-verso">
+              <button type="button" class="verso-fechar" aria-label="Fechar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+              </button>
+              <!-- Sem conta ainda: só o aviso, sem o logo do Instagram -->
+              <span class="verso-breve">em breve</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-projeto="Benchy">
+          <div class="card-giro">
+            <button type="button" class="card-visual card-frente"
+                    aria-label="Ver mais sobre Benchy">
+              <picture>
+                <source type="image/avif" srcset="benchy.avif">
+                <img src="benchy.jpg" loading="lazy" decoding="async" alt="Benchy — newsletter sobre inovação e tech">
+              </picture>
+            </button>
+            <div class="card-verso">
+              <button type="button" class="verso-fechar" aria-label="Fechar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+              </button>
+              <picture>
+                <source type="image/avif" srcset="substack.avif">
+                <img class="verso-marca" src="substack.png" loading="lazy" decoding="async" alt="Substack">
+              </picture>
+              <a class="verso-link" href="https://benchy.substack.com/"
+                 target="_blank" rel="noopener noreferrer">saiba mais</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="card" data-projeto="Not so real">
+          <div class="card-giro">
+            <button type="button" class="card-visual card-frente"
+                    aria-label="Ver mais sobre Not so real">
+              <picture>
+                <source type="image/avif" srcset="notsoreal.avif">
+                <img src="notsoreal.jpg" loading="lazy" decoding="async" alt="Not so real — street art em lambe-lambes">
+              </picture>
+            </button>
+            <div class="card-verso">
+              <button type="button" class="verso-fechar" aria-label="Fechar">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5l14 14M19 5L5 19"/></svg>
+              </button>
+              <picture>
+                <source type="image/avif" srcset="instagram.avif">
+                <img class="verso-marca" src="instagram.png" loading="lazy" decoding="async" alt="Instagram">
+              </picture>
+              <a class="verso-link" href="https://www.instagram.com/notsoreal.art"
+                 target="_blank" rel="noopener noreferrer">saiba mais</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <h3 class="incubacao-titulo reveal">Incubação<br>de novas<br>ideias</h3>
+
+      <p class="incubacao-lista reveal">
+        <strong>Not so real</strong> Street art em lambe-lambes<br>
+        <strong>Benchy</strong> newsletter sobre inovação e tech<br>
+        <strong>Tá calor</strong> Podcast de entretenimento<br>
+        <strong>Unknown Gold</strong> projeto de arte para documentar paixões
+      </p>
+    </div>
+  </section>
+
+  <section class="clientes" id="clientes">
+    <div class="grid2">
+      <h2 class="clientes-title reveal">clientes</h2>
+      <div class="clientes-logos reveal">
+        <picture>
+          <source type="image/avif" srcset="unilever.avif">
+          <img src="unilever.png" loading="lazy" decoding="async" alt="Unilever">
+        </picture>
+        <picture>
+          <source type="image/avif" srcset="wb.avif">
+          <img src="wb.png" loading="lazy" decoding="async" alt="Warner Bros.">
+        </picture>
+        <picture>
+          <source type="image/avif" srcset="nestle.avif">
+          <img src="nestle.png" loading="lazy" decoding="async" alt="Nestlé">
+        </picture>
+        <picture>
+          <source type="image/avif" srcset="danone.avif">
+          <img src="danone.png" loading="lazy" decoding="async" alt="Danone">
+        </picture>
+      </div>
+    </div>
+  </section>
+
+  <section class="fale-conosco" id="contato">
+    <picture>
+      <source type="image/avif" srcset="lobo-guara.avif">
+      <img class="lobo" src="lobo-guara.png" alt="" aria-hidden="true">
+    </picture>
+    <div class="fale-inner">
+      <div class="fale-texto reveal">
+        <h2 class="fale-titulo">
+          <span class="fale-l1">alma curiosa</span>
+          <span class="fale-l2">mente alienígena</span>
+        </h2>
+        <p class="fale-sub">Uma empresa brasileira com foco em construir diferença</p>
+      </div>
+      <button type="button" class="fale-botao reveal"
+              data-email="contact@feedthealien.com"
+              aria-label="Copiar o e-mail contact@feedthealien.com">fale conosco</button>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <picture>
+    <source type="image/avif" srcset="fta.avif">
+    <img class="logo-mark small" src="fta.png" alt="FTA">
+  </picture>
+  <div class="footer-text reveal">
+    <p>
+      <strong>Feed the Alien.</strong> Acreditamos em ideias das mais diferentes,
+      uma consultoria focada em criar e apresentar conteúdo fora do comum.
+      Para mais informações, envie um e-mail para:
+<button type="button" class="copy-email"
+        data-email="contact@feedthealien.com"
+        aria-label="Copiar o e-mail contact@feedthealien.com">contact@feedthealien.com</button>.
+      Toda a arte, código e texto são pensados por humanos e gerados por IA.
+      Ainda feito de Humanos para Humanos.
+    </p>
+    <p class="footer-local">São Paulo | <strong>Brasil</strong></p>
+    <p class="footer-copy">Feed the alien © 2026</p>
+  </div>
+</footer>
+
+</div>
+
+</body>
+</html>

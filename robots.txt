@@ -1,0 +1,23 @@
+# Tudo liberado: o site é uma página só, pública.
+User-agent: *
+Allow: /
+
+# Rastreadores de assistentes de IA, listados à parte porque alguns só
+# obedecem ao próprio nome. Para bloquear qualquer um deles, troque o
+# Allow por Disallow na linha dele.
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+Sitemap: https://feedthealien.com/sitemap.xml

@@ -1268,6 +1268,11 @@ picture > source {
   object-fit: contain;
 }
 
+/* Logo por extenso no lugar do ícone: precisa de mais largura para ser lido */
+.card-verso .verso-marca.verso-marca--logo {
+  width: min(78%, 230px);
+}
+
 .verso-link,
 .verso-breve {
   font-weight: 800;

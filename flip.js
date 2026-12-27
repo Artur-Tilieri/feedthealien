@@ -19,6 +19,9 @@
     verso.inert = !aberto;
   }
 
+  /* Vira true no primeiro clique: quem já entendeu não precisa da dica */
+  var aprendeu = false;
+
   function fecharTodos(exceto) {
     cards.forEach(function (card) {
       if (card !== exceto) virar(card, false);
@@ -30,6 +33,7 @@
     virar(card, false);
 
     card.querySelector('.card-frente').addEventListener('click', function () {
+      aprendeu = true;
       fecharTodos(card);
       virar(card, true);
       /* O foco acompanha o giro, senão o teclado ficaria preso na face que
@@ -53,4 +57,84 @@
     virar(aberto, false);
     aberto.querySelector('.card-frente').focus();
   });
+
+  /* Dica de que os cards viram: ao chegar na seção, os quatro tremem em
+     sequência e, um por vez, os que têm link viram, mostram o verso e voltam.
+     Uma rodada por visita à seção. Para de vez no primeiro clique, espera
+     enquanto o mouse ou o teclado estiver nos cards e não roda para quem
+     pediu menos movimento. */
+  var grade = document.querySelector('.incubacao-grade');
+  var calmo = window.matchMedia('(prefers-reduced-motion: reduce)');
+  if (!grade || !('IntersectionObserver' in window) || !grade.animate) return;
+
+  var comLink = cards.filter(function (c) { return c.querySelector('.verso-link'); });
+  var visivel = false;
+  var rodada = 0;
+
+  function espera(ms) {
+    return new Promise(function (ok) { setTimeout(ok, ms); });
+  }
+
+  function emUso() {
+    return grade.matches(':hover') || grade.contains(document.activeElement);
+  }
+
+  function treme(card) {
+    card.animate(
+      [0, -2.4, 2.4, -1.8, 1.4, -0.7, 0].map(function (g) {
+        return { transform: 'rotate(' + g + 'deg)' };
+      }),
+      { duration: 560, easing: 'ease-in-out' }
+    );
+  }
+
+  async function espia(card) {
+    virar(card, true);
+    await espera(1900);
+    /* Se a pessoa foi até o card enquanto ele estava aberto, ele fica aberto
+       até ela sair: o link não pode fugir do dedo nem do mouse. */
+    while (!aprendeu && (card.matches(':hover') || card.contains(document.activeElement))) {
+      await espera(250);
+    }
+    if (!aprendeu) virar(card, false);
+  }
+
+  /* Mexer num card que virou sozinho também conta como ter entendido */
+  grade.addEventListener('pointerdown', function () { aprendeu = true; });
+
+  async function dica() {
+    var minha = ++rodada;
+    function parar() {
+      return aprendeu || !visivel || document.hidden || minha !== rodada;
+    }
+
+    await espera(900);
+    if (parar() || emUso()) return;
+    for (var i = 0; i < cards.length; i++) {
+      treme(cards[i]);
+      await espera(120);
+    }
+    await espera(700);
+
+    for (var j = 0; j < comLink.length; j++) {
+      while (!parar() && emUso()) await espera(400);
+      if (parar()) return;
+      if (j > 0) {
+        treme(comLink[j]);
+        await espera(620);
+        if (parar()) return;
+      }
+      await espia(comLink[j]);
+      await espera(1500);
+    }
+  }
+
+  new IntersectionObserver(function (entradas) {
+    var agora = entradas[entradas.length - 1].isIntersecting;
+    if (agora && !visivel && !aprendeu && !calmo.matches) {
+      visivel = true;
+      dica();
+    }
+    visivel = agora;
+  }, { threshold: 0.6 }).observe(grade);
 })();
